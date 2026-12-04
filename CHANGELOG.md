@@ -4,6 +4,13 @@
 
 * remove dead code, document and test raw-loader ([#206](https://github.com/rvagg/polendina/issues/206)) ([3ce94c0](https://github.com/rvagg/polendina/commit/3ce94c02208d72e8c174d6607bc30266e2ad69aa))
 
+## [3.4.1](https://github.com/rvagg/polendina/compare/v3.4.0...v3.4.1) (2026-12-04)
+
+
+### Trivial Changes
+
+* **deps:** bump glob from 14.0.7 to 15.0.0 ([#222](https://github.com/rvagg/polendina/issues/222)) ([85c5179](https://github.com/rvagg/polendina/commit/85c517989dd02905b6705f4626b781d60529fc02))
+
 ## [3.4.0](https://github.com/rvagg/polendina/compare/v3.3.8...v3.4.0) (2026-11-07)
 
 
