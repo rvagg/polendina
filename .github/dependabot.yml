@@ -7,6 +7,8 @@ updates:
     commit-message:
       prefix: 'chore'
       include: 'scope'
+    cooldown:
+      default-days: 5
 
   - package-ecosystem: 'npm'
     directory: '/'
@@ -15,6 +17,8 @@ updates:
     commit-message:
       prefix: 'chore'
       include: 'scope'
+    cooldown:
+      default-days: 5
 
   - package-ecosystem: 'npm'
     directory: '/test/consumer'
@@ -23,3 +27,15 @@ updates:
     commit-message:
       prefix: 'chore'
       include: 'scope'
+    cooldown:
+      default-days: 5
+
+  - package-ecosystem: 'npm'
+    directory: '/test/runner'
+    schedule:
+      interval: 'daily'
+    commit-message:
+      prefix: 'chore'
+      include: 'scope'
+    cooldown:
+      default-days: 5

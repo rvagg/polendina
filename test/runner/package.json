@@ -1,0 +1,9 @@
+{
+  "name": "polendina-test-runner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The mocha that runs polendina's own tests, installed outside the root tree so it can't shadow the mocha under test",
+  "devDependencies": {
+    "mocha": "12.0.3"
+  }
+}

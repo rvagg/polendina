@@ -26,7 +26,7 @@
   },
   "scripts": {
     "lint": "standard",
-    "test:run": "npx --yes mocha --require test/setup.js test/test-*.js",
+    "test:run": "npm ci --prefix test/runner --ignore-scripts --no-audit --no-fund && node test/runner/node_modules/mocha/bin/mocha.js --require test/setup.js test/test-*.js",
     "test": "npm run lint && npm run test:run"
   },
   "repository": {
