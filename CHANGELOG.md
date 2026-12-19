@@ -4,6 +4,19 @@
 
 * remove dead code, document and test raw-loader ([#206](https://github.com/rvagg/polendina/issues/206)) ([3ce94c0](https://github.com/rvagg/polendina/commit/3ce94c02208d72e8c174d6607bc30266e2ad69aa))
 
+## [3.4.1](https://github.com/rvagg/polendina/compare/v3.4.0...v3.4.1) (2026-12-11)
+
+
+### Tests
+
+* run the suite with a pinned, locked mocha ([#226](https://github.com/rvagg/polendina/issues/226)) ([8fcfe9a](https://github.com/rvagg/polendina/commit/8fcfe9a772318c0b52e62e43052a4bff7082d9b4))
+
+
+### Trivial Changes
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#224](https://github.com/rvagg/polendina/issues/224)) ([fc17ff7](https://github.com/rvagg/polendina/commit/fc17ff7e5d61d451b2f063d2d3a1a23c3185088d))
+* **deps:** bump glob from 14.0.7 to 15.0.0 ([#222](https://github.com/rvagg/polendina/issues/222)) ([85c5179](https://github.com/rvagg/polendina/commit/85c517989dd02905b6705f4626b781d60529fc02))
+
 ## [3.4.0](https://github.com/rvagg/polendina/compare/v3.3.8...v3.4.0) (2026-11-07)
 
 
