@@ -4,6 +4,15 @@
 
 * remove dead code, document and test raw-loader ([#206](https://github.com/rvagg/polendina/issues/206)) ([3ce94c0](https://github.com/rvagg/polendina/commit/3ce94c02208d72e8c174d6607bc30266e2ad69aa))
 
+## [3.4.2](https://github.com/rvagg/polendina/compare/v3.4.1...v3.4.2) (2026-12-25)
+
+
+### Trivial Changes
+
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.4 ([#234](https://github.com/rvagg/polendina/issues/234)) ([85c4163](https://github.com/rvagg/polendina/commit/85c41637ba8db0f76704314c004876252b87b10c))
+* **deps:** bump puppeteer from 25.19.0 to 26.3.0 ([#233](https://github.com/rvagg/polendina/issues/233)) ([08861ea](https://github.com/rvagg/polendina/commit/08861ea61ba8f89e302480d4611d87834112c941))
+* **deps:** bump strip-ansi from 7.2.0 to 8.0.0 ([#232](https://github.com/rvagg/polendina/issues/232)) ([91f35eb](https://github.com/rvagg/polendina/commit/91f35eba61faed56c74aaefd3f3fc24f2002e9c1))
+
 ## [3.4.1](https://github.com/rvagg/polendina/compare/v3.4.0...v3.4.1) (2026-12-11)
 
 
